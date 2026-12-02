@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Adarsh Kumar | DevOps Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2f5fa;--surface:#fff;--ink:#14203a;--mute:#5a6782;--line:#d9e0ec;--acc:#0b72c9;--sig:#c77700;--ok:#12805c;--glow:rgba(11,114,201,.14);
+--d:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;--b:'Figtree','Segoe UI',system-ui,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1526;--surface:#141f36;--ink:#e8eefb;--mute:#93a2c0;--line:#25324f;--acc:#5db8f5;--sig:#ffb547;--ok:#4fd6a0;--glow:rgba(93,184,245,.16)}}
+:root[data-theme="dark"]{--bg:#0d1526;--surface:#141f36;--ink:#e8eefb;--mute:#93a2c0;--line:#25324f;--acc:#5db8f5;--sig:#ffb547;--ok:#4fd6a0;--glow:rgba(93,184,245,.16)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 var(--b);overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+nav .links{display:flex;gap:22px;align-items:center;font-weight:500;font-size:15px}
+nav a{text-decoration:none;color:var(--mute);transition:color .2s}nav a:hover{color:var(--ink)}
+.logo{font:800 20px var(--d);color:var(--ink)!important}
+#theme{background:none;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:6px 12px;cursor:pointer;font:500 14px var(--b)}
+#theme:hover{border-color:var(--acc)}
+@media(max-width:640px){nav .links a:not(.logo){display:none}}
+.hero{position:relative;padding:56px 0 80px}
+.hero::before{content:"";position:absolute;inset:-60px -200px auto;height:520px;background:radial-gradient(420px circle at var(--mx,30%) var(--my,30%),var(--glow),transparent 70%);pointer-events:none}
+.hero h1{font:800 clamp(44px,8vw,92px)/1 var(--d);letter-spacing:-.03em;margin:0 0 18px}
+.hero p.lead{max-width:60ch;font-size:19px;color:var(--mute);margin:0 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:12px;font-weight:600;text-decoration:none;border:1px solid var(--line);background:var(--surface);transition:transform .2s,border-color .2s}
+.btn:hover{transform:translateY(-3px);border-color:var(--acc)}
+.btn.p{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+.pipe{margin-top:56px;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:24px}
+.pipe-h{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:22px}
+.pipe-h b{font:700 18px var(--d)}
+.stages{display:flex;gap:0;align-items:flex-start;overflow-x:auto;padding-bottom:6px}
+.st{flex:1;min-width:104px;text-align:center;position:relative;font-size:14px;color:var(--mute)}
+.st::before{content:"";position:absolute;top:17px;left:-50%;width:100%;height:3px;background:var(--line);z-index:0}
+.st:first-child::before{display:none}
+.st::after{content:"";position:absolute;top:17px;left:-50%;width:0;height:3px;background:var(--ok);transition:width .5s;z-index:0}
+.st:first-child::after{display:none}
+.st.done::after,.st.on::after{width:100%}
+.dot{position:relative;z-index:1;width:36px;height:36px;border-radius:50%;margin:0 auto 8px;background:var(--bg);border:3px solid var(--line);display:grid;place-items:center;font-size:15px;transition:all .3s}
+.st.on .dot{border-color:var(--sig);transform:scale(1.18);box-shadow:0 0 0 6px var(--glow)}
+.st.done .dot{background:var(--ok);border-color:var(--ok);color:var(--bg)}
+.st.done,.st.on{color:var(--ink)}
+.log{margin:20px 0 0;background:var(--bg);border-radius:12px;padding:14px 16px;font:14px/1.7 ui-monospace,Menlo,Consolas,monospace;color:var(--mute);min-height:96px;max-height:132px;overflow:auto}
+.log i{font-style:normal;color:var(--ok)}
+section{padding:72px 0;border-top:1px solid var(--line)}
+h2{font:800 clamp(30px,5vw,46px)/1.1 var(--d);letter-spacing:-.02em;margin:0 0 28px}
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:40px}
+@media(max-width:760px){.about{grid-template-columns:1fr}}
+.facts{display:grid;gap:14px;align-content:start}
+.fact{padding:16px 18px;border-left:3px solid var(--acc);background:var(--surface);border-radius:0 12px 12px 0}
+.fact b{display:block;font:700 22px var(--d)}.fact span{color:var(--mute);font-size:15px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.tab{border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:8px 16px;border-radius:99px;cursor:pointer;font:500 15px var(--b);transition:all .2s}
+.tab:hover{border-color:var(--acc)}
+.tab[aria-selected="true"]{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;min-height:120px;align-content:flex-start}
+.chip{padding:8px 16px;border-radius:10px;background:var(--surface);border:1px solid var(--line);font-weight:500;animation:pop .35s both;transition:transform .2s,border-color .2s}
+.chip:hover{transform:translateY(-3px) rotate(-1deg);border-color:var(--sig)}
+@keyframes pop{from{opacity:0;transform:scale(.8)}to{opacity:1;transform:none}}
+.tl{position:relative;margin-left:8px;padding-left:28px;border-left:3px solid var(--line)}
+.job{position:relative;margin-bottom:36px}
+.job::before{content:"";position:absolute;left:-38px;top:8px;width:15px;height:15px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 5px var(--glow)}
+.job h3{font:700 22px var(--d);margin:0}.job .m{color:var(--mute);font-size:15px;margin:2px 0 10px}
+.job ul,.proj ul{margin:0;padding-left:20px}.job li,.proj li{margin-bottom:6px}
+.proj{border-bottom:1px solid var(--line)}
+.proj button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;background:none;border:0;color:var(--ink);text-align:left;padding:22px 0;cursor:pointer;font:700 clamp(20px,3vw,28px) var(--d)}
+.proj button small{display:block;font:400 15px var(--b);color:var(--mute);margin-top:2px}
+.proj button:hover .pm{background:var(--acc);color:var(--bg)}
+.pm{flex:none;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-size:22px;transition:transform .35s,background .2s}
+.proj.open .pm{transform:rotate(45deg)}
+.pb{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s}
+.proj.open .pb{grid-template-rows:1fr}
+.pb>div{overflow:hidden}
+.pb .in{padding:0 0 24px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.tags span{font-size:13px;padding:4px 10px;border-radius:6px;background:var(--glow);color:var(--ink)}
+.pb a{color:var(--acc);font-weight:600}
+.contact{text-align:center}
+.contact p{color:var(--mute);max-width:52ch;margin:0 auto 26px}
+.contact .btns{justify-content:center}
+footer{padding:28px 0 40px;text-align:center;color:var(--mute);font-size:14px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a class="logo" href="#top">Adarsh Kumar</a>
+<div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a><button id="theme" type="button" aria-label="Toggle light or dark theme">Theme</button></div></nav>
+
+<header class="hero" id="top">
+<h1>I ship code<br>to production, safely.</h1>
+<p class="lead">I’m Adarsh, a DevOps engineer at HCLTech. I build cloud infrastructure, CI/CD pipelines and Kubernetes deployments on AWS, with security checks built in from the first commit.</p>
+<div class="btns"><a class="btn p" href="#projects">See my projects</a><a class="btn" href="#contact">Get in touch</a></div>
+
+<div class="pipe" aria-label="Interactive CI/CD pipeline demo">
+<div class="pipe-h"><b>My DevBoard pipeline, step by step</b><button class="btn p" id="run" type="button">Run pipeline</button></div>
+<div class="stages" id="stages"></div>
+<div class="log" id="log" aria-live="polite">Press “Run pipeline” to watch a commit travel to production.</div>
+</div>
+</header>
+
+<section id="about"><h2>About</h2>
+<div class="about"><div>
+<p>I’m a DevOps engineer with hands-on experience in cloud infrastructure, containerized application deployment, CI/CD automation, Kubernetes and infrastructure as code.</p>
+<p>I’ve built and deployed multi-tier applications on AWS, and set up DevSecOps and GitOps workflows with GitHub Actions, Jenkins, Terraform, Docker and Argo CD.</p></div>
+<div class="facts">
+<div class="fact"><b>12+</b><span>containerized services kept available across dev, staging and production</span></div>
+<div class="fact"><b>20%</b><span>faster deployments after improving CI/CD pipelines</span></div>
+</div></div></section>
+
+<section id="skills"><h2>Skills</h2>
+<div class="tabs" role="tablist" id="tabs"></div>
+<div class="chips" id="chips" role="tabpanel"></div></section>
+
+<section id="work"><h2>Experience</h2>
+<div class="tl">
+<div class="job"><h3>DevOps Engineer, HCLTech</h3><div class="m">Noida, India · Aug 2025 to present</div>
+<ul><li>Support application deployment, infrastructure automation and cloud operations across multiple environments.</li>
+<li>Keep 12+ containerized services available by administering Linux servers and Kubernetes workloads.</li>
+<li>Cut deployment time by 20% by improving CI/CD pipelines and automating build, test and deploy stages.</li>
+<li>Build alerts and Grafana dashboards with Prometheus and PromQL, and analyze logs and metrics in ELK to catch issues early, reduce alert noise and troubleshoot performance.</li></ul></div>
+<div class="job"><h3>DevOps Engineer Intern, CodeElevate</h3><div class="m">Dec 2024 to Feb 2025</div>
+<ul><li>Managed GitHub workflows (branching, pull requests, version control) and containerized web apps with Docker, optimizing Dockerfiles.</li>
+<li>Built GitHub Actions CI pipelines for integration, builds and testing, and gained project experience with Kubernetes, Terraform, Prometheus and Grafana.</li></ul></div>
+</div></section>
+
+<section id="projects"><h2>Projects</h2>
+<div class="proj open"><button type="button" aria-expanded="true"><span>DevBoard<small>Three-tier app on Amazon EKS with GitOps delivery</small></span><span class="pm">+</span></button>
+<div class="pb"><div><div class="in"><ul><li>Deployed a React, Go API and PostgreSQL application on Amazon EKS, exposed through ALB Ingress, with PostgreSQL as a StatefulSet on EBS gp3 storage.</li>
+<li>Built a GitHub Actions DevSecOps pipeline with code, secret, dependency, Dockerfile and image scanning, then published SHA-tagged images and updated manifests for Argo CD.</li></ul>
+<div class="tags"><span>AWS EKS</span><span>EBS</span><span>ALB</span><span>Argo CD</span><span>GitHub Actions</span><span>Docker</span><span>Trivy</span><span>Helm</span></div>
+<a href="https://github.com/adkrbuss-ops/devboard" target="_blank" rel="noopener">View on GitHub</a></div></div></div></div>
+
+<div class="proj"><button type="button" aria-expanded="false"><span>Goal Tracker<small>Three-tier AWS infrastructure with Terraform</small></span><span class="pm">+</span></button>
+<div class="pb"><div><div class="in"><ul><li>Provisioned a multi-AZ AWS network with Terraform: public and private subnets, an Internet Gateway and NAT Gateways.</li>
+<li>Deployed frontend and backend images on EC2 Auto Scaling Groups behind external and internal load balancers, with database replication, bastion access, IAM, Secrets Manager and CloudWatch.</li></ul>
+<div class="tags"><span>Terraform</span><span>VPC</span><span>EC2</span><span>Auto Scaling</span><span>ELB</span><span>NAT Gateway</span><span>Secrets Manager</span><span>CloudWatch</span><span>IAM</span><span>Docker</span><span>Linux</span></div>
+<a href="https://github.com/adkrbuss-ops/aws-three-tier-terraform" target="_blank" rel="noopener">View on GitHub</a></div></div></div></div>
+
+<div class="proj"><button type="button" aria-expanded="false"><span>Wanderlust Mega Project<small>DevSecOps and GitOps pipeline for a MERN app</small></span><span class="pm">+</span></button>
+<div class="pb"><div><div class="in"><ul><li>Built a pipeline for a three-tier MERN application using Jenkins, OWASP Dependency-Check, SonarQube and Trivy for code quality and vulnerability scanning.</li>
+<li>Automated deployment to Amazon EKS with Argo CD, and set up Prometheus and Grafana monitoring with email alerts.</li></ul>
+<div class="tags"><span>AWS EKS</span><span>EC2</span><span>IAM</span><span>Kubernetes</span><span>Docker</span><span>Jenkins</span><span>Argo CD</span><span>SonarQube</span><span>OWASP</span><span>Trivy</span><span>Prometheus</span><span>Grafana</span><span>Helm</span><span>Redis</span></div>
+<a href="https://github.com/adkrbuss-ops/Wanderlust-Mega-Project" target="_blank" rel="noopener">View on GitHub</a></div></div></div></div>
+</section>
+
+<section id="edu"><h2>Education</h2>
+<p><b>B.Tech, Computer Science</b><br>Dr. A.P.J. Abdul Kalam Technical University<br><span style="color:var(--mute)">Aug 2021 to Jun 2025</span></p></section>
+
+<section id="contact" class="contact"><h2>Let’s work together</h2>
+<p>I’m open to DevOps and cloud roles. The quickest way to reach me is email.</p>
+<div class="btns"><a class="btn p" href="mailto:adarshkumarggps@gmail.com">Email me</a><button class="btn" id="copy" type="button">Copy email</button><a class="btn" href="https://github.com/adkrbuss-ops" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://linkedin.com/in/adarshggps" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="tel:+919798969556">Call</a></div></section>
+<footer>© 2026 Adarsh Kumar</footer>
+</div>
+
+<script>
+const $=s=>document.querySelector(s);
+const stages=[["Commit","⌥","Pushed commit a3f9c21 to main"],["Scan code","🔍","Code, secret and dependency scans passed"],["Build","🐳","Docker image built, Dockerfile lint clean"],["Trivy","🛡","Image scan: 0 critical vulnerabilities"],["Push","📦","Published image tagged with commit SHA"],["Argo CD","🔄","Manifests updated, Argo CD synced"],["Live","✓","DevBoard healthy on EKS behind ALB"]];
+$("#stages").innerHTML=stages.map((s,i)=>`<div class="st" data-i="${i}"><div class="dot">${i+1}</div>${s[0]}</div>`).join("");
+const els=[...document.querySelectorAll(".st")],log=$("#log"),run=$("#run");let busy=false;
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+function go(){if(busy)return;busy=true;run.disabled=true;log.innerHTML="";els.forEach(e=>e.className="st");let i=0;
+(function step(){if(i>0){els[i-1].className="st done";log.innerHTML+=`<i>✓</i> ${stages[i-1][2]}<br>`;log.scrollTop=log.scrollHeight}
+if(i===stages.length){busy=false;run.disabled=false;run.textContent="Run again";return}
+els[i].classList.add("on");i++;setTimeout(step,reduce?150:700)})()}
+run.onclick=go;
+const hero=$(".hero");let first=true;
+new IntersectionObserver(e=>{if(e[0].isIntersecting&&first){first=false;setTimeout(go,900)}},{threshold:.4}).observe($(".pipe"));
+hero.addEventListener("pointermove",e=>{const r=hero.getBoundingClientRect();hero.style.setProperty("--mx",(e.clientX-r.left)+"px");hero.style.setProperty("--my",(e.clientY-r.top)+"px")});
+const skills={"Cloud":["Amazon EC2","Amazon EKS","Amazon ECR","Amazon ECS","AWS IAM","Application Load Balancer (ALB)","Amazon S3","Amazon RDS","Amazon EBS","Amazon EC2 Auto Scaling","AWS Lambda","Amazon DynamoDB","Amazon Route 53","Amazon CloudWatch","Amazon VPC","Amazon CloudFront","Amazon SQS","AWS Elastic Beanstalk"],
+"Containers":["Docker","Kubernetes","Helm"],"CI/CD and GitOps":["Jenkins","GitHub Actions","GitLab CI/CD","Argo CD","Git","GitHub"],
+"IaC":["Terraform","Ansible","YAML"],"Monitoring and security":["Prometheus","Grafana","ELK/EFK Stack","Trivy","DevSecOps"],
+"Scripting and systems":["Python","Bash","Shell scripting","Linux (Ubuntu)","Nginx","Apache"],
+"Other":["REST APIs","Postman","API testing","Networking","DNS","SSL/TLS","SQL","Excel","Power BI","NumPy","Pandas","Agile"]};
+const tabs=$("#tabs"),chips=$("#chips");
+function show(k){[...tabs.children].forEach(t=>t.setAttribute("aria-selected",t.dataset.k===k));
+chips.innerHTML=skills[k].map((s,i)=>`<span class="chip" style="animation-delay:${i*35}ms">${s}</span>`).join("")}
+Object.keys(skills).forEach(k=>{const b=document.createElement("button");b.className="tab";b.type="button";b.role="tab";b.dataset.k=k;b.textContent=k;b.onclick=()=>show(k);tabs.appendChild(b)});
+show("Cloud");
+document.querySelectorAll(".proj button").forEach(b=>b.onclick=()=>{const p=b.parentElement,o=!p.classList.contains("open");p.classList.toggle("open",o);b.setAttribute("aria-expanded",o)});
+$("#copy").onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText("adarshkumarggps@gmail.com");b.textContent="Copied"}catch(_){b.textContent="adarshkumarggps@gmail.com"}setTimeout(()=>b.textContent="Copy email",2200)};
+$("#theme").onclick=()=>{const r=document.documentElement,dark=r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches;r.dataset.theme=dark?"light":"dark"};
+</script>
+</body>
+</html>
